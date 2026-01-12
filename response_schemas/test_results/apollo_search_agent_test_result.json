@@ -1,0 +1,28 @@
+{
+  "agent_name": "Apollo Search Agent",
+  "agent_id": "6965411953963ad1e1150f03",
+  "test_message": "Search for \"Marketing Director\" in \"SaaS\" industry",
+  "expected_purpose": "search",
+  "timestamp": "2026-01-12T18:45:36.592269",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "leads": [],
+      "total_results": 0,
+      "search_criteria": {
+        "person_name": null,
+        "company_name": null,
+        "job_title": "Marketing Director",
+        "industry": "SaaS",
+        "location": null
+      }
+    },
+    "metadata": {
+      "agent_name": "Apollo Search Agent",
+      "timestamp": "2024-06-09T16:40:01Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"leads\": [],\n    \"total_results\": 0,\n    \"search_criteria\": {\n      \"person_name\": null,\n      \"company_name\": null,\n      \"job_title\": \"Marketing Director\",\n      \"industry\": \"SaaS\",\n      \"location\": null\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Apollo Search Agent\",\n    \"timestamp\": \"2024-06-09T16:40:01Z\"\n  }\n}"
+}
